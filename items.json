@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Button Label Here",
+    "content": "Text that gets copied to clipboard"
+  },
+  {
+    "title": "Another Button",
+    "content": "Multi-line text works too!\nJust use \\n for new lines."
+  }
+]
